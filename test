@@ -1,1 +1,6 @@
-print("hello_world")
+square <- function (x) {
+  x*x
+}
+
+square(c(2,4))
+square(4)
